@@ -1,5 +1,3 @@
-# Monoprice 10761 Amp Controller — User Guide
-
 ## Table of Contents
 
 1. [Overview](#overview)
